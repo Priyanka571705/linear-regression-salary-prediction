@@ -29,7 +29,7 @@ Developer quickstart
 1. Clone the repository and open the project folder:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Priyanka571705/linear-regression-salary-prediction
 cd Data-Science-project/Linear_Regression_Data
 ```
 
